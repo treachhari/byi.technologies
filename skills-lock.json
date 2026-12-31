@@ -1,0 +1,383 @@
+{
+  "skills": {
+    "Animated Landing Page": {
+      "commit": "6e4a569c9ef24b47666edc88b6e0643b239a33eb",
+      "computedHash": "5fe64b21a572a3b5e35b52d35a9b85f8018b7bb9cf2f413de60dfd5b9261ef9b",
+      "skillPath": "animated-landing-page/SKILL.md",
+      "source": "anurag-panda-dev/opencode-skills",
+      "sourceType": "github"
+    },
+    "agent-ui": {
+      "commit": "1cab7edf0c80983dd283d92400c15b892866cc87",
+      "computedHash": "d1cb1ac6579f4bbcc8fa2564fc9ef280dde6133b67da447cb161cab5662c5dfd",
+      "skillPath": "ui/agent-ui/SKILL.md",
+      "source": "inference-sh/skills",
+      "sourceType": "github"
+    },
+    "animate": {
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "computedHash": "5aaabe90aed10d2d3b0863e55aa97771454848e14ec9b6963923332facb06f5f",
+      "skillPath": "skills/animate/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "animate-expo": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "44f81cd344d9e3c152a072bb2a0faac430f5d234ec1e8006b561c9242c82e133",
+      "skillPath": "skills/animate-expo/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "animation-principles": {
+      "commit": "ea59dc0e35a4330bef9577d1414a90a2c366abec",
+      "computedHash": "0e10e82ac1e500bba0ea98b8276db9a9a8ba759ed8c5f0066079612f8fbc9977",
+      "skillPath": "skills/animation-principles/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github"
+    },
+    "animation-vocabulary": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "c26652dd1cac61193864108ff481e1f55e3f5943e462750362ad035033d6d81c",
+      "skillPath": "skills/animation-vocabulary/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "apple-design": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "d1286bfd40bb6612bda04ae5d3bdc9dcbafe13980e97d5e721b076a7b90942ad",
+      "skillPath": "skills/apple-design/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "ask-emil": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "f29036f7008343cee847c21dcb138ec1b8a65c56cdc7426bb25dee4f771b6dbb",
+      "skillPath": "skills/ask-emil/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "ask-sonner": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "edecb2b9a86288e52f54a95ac2887297be1c2f024822762a95da1d32fc979347",
+      "skillPath": "skills/ask-sonner/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "body-text-and-reading": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "1ba3e1bdd614e35225d404b83ee910d7b4176f33f5b9cabf2c73b8ebff63ef26",
+      "skillPath": "skills/body-text-and-reading/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "break-ui": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "0c935c5466050f33881d3ee5fcd1a4f17d13372995d3c1171817066a770c8e72",
+      "skillPath": "skills/break-ui/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "chat-ui": {
+      "commit": "1cab7edf0c80983dd283d92400c15b892866cc87",
+      "computedHash": "31713210679be30ed0c049127f9fa2a722663f6525d213fae18a5b37dbd8b94c",
+      "skillPath": "ui/chat-ui/SKILL.md",
+      "source": "skills-shell/superpowers",
+      "sourceType": "github"
+    },
+    "choreograph": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "0bc806df9290ab6f8f8a8838aecc45583516a92673044d7ea8acaf4106ab25a1",
+      "skillPath": "skills/choreograph/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "color-and-icon-fonts": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "c84e1f8feb8f4e7cc83bbf9614be1ccd1d94e732be9a7a3cc0436c0ad73af2b6",
+      "skillPath": "skills/color-and-icon-fonts/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "design-token-generation": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "bdfc18256d141054dea422495f02280dfa8d30de67c818db4541ac6801b85465",
+      "skillPath": "skills/design-token-generation/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "editorial-web-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "4fc2d11ca531d567f2e2702a3f294195736eba51ef01cddae695ccaf4edbf84b",
+      "skillPath": "skills/editorial-web-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "emil-design-eng": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "cfc88d582afa9fc5bce16699a4f7c1cee1728e278cd433e6852f8164650e57ba",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "fix-layout-shift": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "c940599357fc3b55033ec426070b2263bb49f9bb9768baeab876066c1bd0b747",
+      "skillPath": "skills/fix-layout-shift/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "font-loading-and-performance": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "4b00960c0eaf81f17f143a247e95574d40c0f933294271979bcd6c8e531d7dd0",
+      "skillPath": "skills/font-loading-and-performance/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "gestures": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "4183654d8e9c974c0c830052f8fb96e1cc9b179a648f6e27749419a592d2016f",
+      "skillPath": "skills/gestures/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "hierarchy-and-scale": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "e7da52e29538272bf99894a7c42ead82abf9b975284dc0e3ca93226e8ddbe2ca",
+      "skillPath": "skills/hierarchy-and-scale/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "improve-animations": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "07f4fecb0a4b2de6dd90754ce566ed6251536846748c2a7441dd66bc37c50014",
+      "skillPath": "skills/improve-animations/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "interaction-design": {
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "computedHash": "2f0c4351bcfb4b0d82edea9e01916d7388c9ac37ea5edb951b7c3a3afddf038c",
+      "skillPath": "plugins/ui-design/skills/interaction-design/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "international-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "065140b01b4e503302af6f078777025ec2dfc1debced5c35f29527e3183247f0",
+      "skillPath": "skills/international-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "javascript-animation": {
+      "commit": "ea59dc0e35a4330bef9577d1414a90a2c366abec",
+      "computedHash": "a77d823eb8f0cb6705eb29b51f310a6a4887dbad551531ecb79a33c7cd19a305",
+      "skillPath": "skills/javascript-animation/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github"
+    },
+    "learn-taste": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "0aab0d9315aa10e211c3a43b66d8bf5924257777767e483773f2409576ccab83",
+      "skillPath": "skills/learn-taste/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "microtypography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "6960cc5c3802299cb20b2d0b85c1455cb9541bccd901cc4c3bb2f7f0145fcdec",
+      "skillPath": "skills/microtypography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "mobile-native": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "6f92ddd89e79fea825c1ad99fccb9eba5fb031bf9f492f55ed0bf700bc8db0c9",
+      "skillPath": "skills/mobile-native/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "motion-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "d5bd683a315a369b208520f5532fe966fd96f8105606b14c859cd0258b0d2741",
+      "skillPath": "skills/motion-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "pick-ui-library": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "d2664d0251f9999baa0476119184c5dc2bdc8fb1b9173cfff87eee62e3967a13",
+      "skillPath": "skills/pick-ui-library/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "prototype": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "edf605585f50e5244dbdef490f29504575ea87a1f11c9d2e3203f7edc3a211d6",
+      "skillPath": "skills/prototype/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "responsive-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "1d3ca1dca29872c97188c1c619a351302e559d1ec82a12d1c5d3f2b6f7033380",
+      "skillPath": "skills/responsive-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "security-audit": {
+      "commit": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "computedHash": "e31c4ab6334a41454eb0652b51add9583054bd8e997d5d4334a44472dcf9ef6d",
+      "skillPath": "skills/security-audit/SKILL.md",
+      "source": "TerminalSkills/skills",
+      "sourceType": "github"
+    },
+    "threejs-animation": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "f2f976732dea06d7fac08a04ede5af04972ab2d6a2584296a9681c04d810ecb6",
+      "skillPath": "skills/threejs-animation/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-geometry": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "87ce2f3c362c7dcd9a64a1f52325677addc99fe729102e71371134dfe39d5723",
+      "skillPath": "skills/threejs-geometry/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "ba5d9b99014ac5e95e1e9ae1f3ceec43634c67c32b9ea127f535b6c6f4aab56f",
+      "skillPath": "skills/threejs-loaders/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "801d83f1a11d831bdb5fe5085a0a53f4fb6682b0f3e3f811bf0f774ce4a9ca1c",
+      "skillPath": "skills/threejs-performance/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-react-three-fiber": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "7fe2c5bc64d41c59f6df220bf25e8f3e9009a7c64f57fb3ea0bd934a83b73f65",
+      "skillPath": "skills/threejs-react-three-fiber/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "type": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "4d1985df267e8955ac99424834d65ff02c17f5071472553391fe46af973717d6",
+      "skillPath": "skills/type/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "type-foundations": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "158d0d4fe78aadd1609309f466895029b2de94d43e2efdc96bf9d391997247a5",
+      "skillPath": "skills/type-foundations/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typeface-anatomy": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "aad014bcc9face4b84ca22a411625bb3107a822aafd055839652c4155da446a8",
+      "skillPath": "skills/typeface-anatomy/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typeface-pairing": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "bc342af4fa6d98859f7a7cc4d89e3ec0569118973c6265436c561078d1200696",
+      "skillPath": "skills/typeface-pairing/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typeface-selection": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "edfb863f429366cb24e77a40c241fc124bd7b35552596c253f2434aa2139f5c0",
+      "skillPath": "skills/typeface-selection/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-accessibility": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "3eae1f6e75d1708256ed253543ca75e0668816af5956bc8777440e8daf866b44",
+      "skillPath": "skills/typography-accessibility/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-audit": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "cd2a8fad481b13b0c43aaff457bf0a889fb9bbd18eb35e658a6c6ca8ec37646c",
+      "skillPath": "skills/typography-audit/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-critique": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "79bea124c3bba284bd21f65b7a91fc23da489650f51423dad4c2c01b1422fa59",
+      "skillPath": "skills/typography-critique/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "typography-layout-systems": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "42ea9534526cc9a659ae9dea3f8cbdae0ef6fbd9390e2bba77ea78a1a5f80656",
+      "skillPath": "skills/typography-layout-systems/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "ui-component-typography": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "bcdfdd15f9271d9e35fd50ff73775dd03788e72a2e581005e092be724740d7b5",
+      "skillPath": "skills/ui-component-typography/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "ui-research": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "8e48f4168e89545e4ae8e392e6d50cb8f8add1dbb1d4a4b77ca54d2510776cc9",
+      "skillPath": "skills/ui-research/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "ui-ux-designer": {
+      "commit": "ea59dc0e35a4330bef9577d1414a90a2c366abec",
+      "computedHash": "0b9af8f5ecbf451f5bec4da68b0a32670e9b299445e5437fced0180327ec195c",
+      "skillPath": "skills/ui-ux-designer/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github"
+    },
+    "variable-fonts": {
+      "commit": "07867dcdc7e4bf7fa94b5fabc3d1b522c0921a7c",
+      "computedHash": "ae15d6596138d27ef8a01ad839a84a614eff94f29f1c11c7d95a93ee0c51ef11",
+      "skillPath": "skills/variable-fonts/SKILL.md",
+      "source": "jpoindexter/typography-skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "write-swift": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "749d1f94b66456cf3e985fe01a75afd70cceb238872a0eccc6ae25104ea9234a",
+      "skillPath": "skills/write-swift/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
